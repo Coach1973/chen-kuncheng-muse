@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<!-- 判定：製作者＝MUSE；網頁＝A 個人品牌（主角陳坤成本人，沒有報名場次） -->
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>陳坤成｜從台積電工程師到石斑魚復仇者聯盟</title>
+<meta name="description" content="陳坤成，高雄永安新港社合執行長。2016年霸王寒流後辭去台積電工程師工作返鄉，與太太蘇郁暄打造蘇班長安心石斑品牌、建立電商平台，111年榮獲第三屆農村領航獎。">
+<style>
+:root{
+  --sea:#06384a; --sea2:#0a5468; --teal:#0e7c86; --foam:#e8f4f2;
+  --sand:#faf3e3; --paper:#fffdf7; --ink:#17323b; --muted:#4c6a72;
+  --coral:#e4572e; --gold:#d9a441; --line:#d7e6e2;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif;
+  font-size:22px;line-height:1.75;color:var(--ink);background:var(--paper);
+  word-break:keep-all;line-break:strict;overflow-wrap:break-word;
+}
+img{max-width:100%;display:block}
+a{color:var(--teal);text-decoration:none}
+a:hover{text-decoration:underline}
+.nw{white-space:nowrap}
+.wrap{max-width:1240px;margin:0 auto;padding:0 28px}
+section{padding:84px 0}
+.kicker{font-size:20px;letter-spacing:.35em;color:var(--coral);font-weight:700;margin-bottom:10px}
+h2{font-size:44px;line-height:1.35;color:var(--sea);margin-bottom:18px}
+.lead{color:var(--muted);max-width:900px;margin-bottom:36px}
+.rise{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.rise.in{opacity:1;transform:none}
+
+/* 段落導覽小圓點 */
+.dots{position:fixed;right:22px;top:50%;transform:translateY(-50%);z-index:60;display:flex;flex-direction:column;gap:14px}
+.dots a{width:14px;height:14px;border-radius:50%;background:#b9d4d0;border:2px solid #fff;box-shadow:0 1px 5px rgba(0,0,0,.25)}
+.dots a.on{background:var(--coral)}
+.dots a:hover{text-decoration:none}
+
+/* 開場 */
+.hero{position:relative;background:linear-gradient(160deg,var(--sea) 0%,var(--sea2) 55%,var(--teal) 100%);color:#fff;overflow:hidden;padding:96px 0 130px}
+#bubbles{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.hero .wrap>*{min-width:0}
+.hero .kicker{color:#ffd9a8}
+.hero h1{font-size:76px;line-height:1.2;letter-spacing:.04em}
+.hero .en{font-size:24px;letter-spacing:.42em;color:#bfe3dd;margin:8px 0 22px}
+.hero .tag{font-size:30px;line-height:1.6;font-weight:700;color:#fff;margin-bottom:18px}
+.hero .sub{color:#d7efea;max-width:560px}
+.badges{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.badges span{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.45);color:#fff;border-radius:999px;padding:7px 20px;font-size:20px;font-weight:700}
+.hero figure{border-radius:22px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.35);background:#fff}
+.hero figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero figcaption{background:#fff;color:var(--ink);font-size:20px;padding:14px 22px}
+.wave{position:absolute;left:0;right:0;bottom:-2px;width:100%;height:84px;z-index:1}
+.wave path{animation:drift 9s ease-in-out infinite alternate}
+@keyframes drift{from{transform:translateX(-26px)}to{transform:translateX(26px)}}
+
+/* 跑馬燈 */
+.marquee{background:var(--gold);color:#3d2c07;overflow:hidden;padding:13px 0;font-weight:700;font-size:21px}
+.marquee .track{display:inline-block;white-space:nowrap;animation:scroll 30s linear infinite}
+@keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* 重點數字 */
+.numbers{background:var(--foam);padding:64px 0}
+.num-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.num-grid>*{min-width:0}
+.num{background:#fff;border-radius:18px;padding:30px 24px;text-align:center;box-shadow:0 8px 24px rgba(6,56,74,.08);transition:transform .3s ease}
+.num:hover{transform:translateY(-6px)}
+.num .v{font-size:52px;font-weight:800;color:var(--sea);line-height:1.2}
+.num .v small{font-size:26px;color:var(--coral)}
+.num .l{color:var(--muted);font-size:20px;margin-top:6px}
+
+/* 學經歷 */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:start}
+.split>*{min-width:0}
+.split figure{border-radius:20px;overflow:hidden;box-shadow:0 16px 40px rgba(6,56,74,.16)}
+.split figure img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.split figcaption{background:var(--sand);color:var(--ink);font-size:20px;padding:13px 20px}
+.resume{list-style:none}
+.resume li{background:#fff;border:1px solid var(--line);border-left:6px solid var(--teal);border-radius:14px;padding:20px 24px;margin-bottom:16px}
+.resume .r{font-weight:800;color:var(--sea);font-size:24px}
+.resume .d{color:var(--muted)}
+
+/* 專長 */
+.expert{background:var(--sand)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;align-items:start}
+.cards>*{min-width:0}
+.card{background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 12px 32px rgba(6,56,74,.10);transition:transform .3s ease,box-shadow .3s ease}
+.card:hover{transform:translateY(-8px);box-shadow:0 22px 44px rgba(6,56,74,.18)}
+.card img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.card .body{padding:26px 28px 30px;color:var(--ink)}
+.card h3{font-size:28px;color:var(--sea);margin-bottom:12px}
+.card p{color:#33525c}
+
+/* 生活事蹟 */
+.timeline{position:relative;margin-top:8px}
+.timeline::before{content:"";position:absolute;left:118px;top:6px;bottom:6px;width:4px;background:linear-gradient(var(--teal),var(--gold));border-radius:4px}
+.tl{display:grid;grid-template-columns:96px 44px 1fr;gap:0 8px;margin-bottom:26px;align-items:start}
+.tl>*{min-width:0}
+.tl .yr{font-size:26px;font-weight:800;color:var(--coral);text-align:right;padding-top:16px}
+.tl .dot{width:22px;height:22px;border-radius:50%;background:#fff;border:6px solid var(--teal);margin:22px auto 0;position:relative;z-index:1}
+.tl .box{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px 26px;box-shadow:0 8px 22px rgba(6,56,74,.06)}
+.tl h3{font-size:25px;color:var(--sea);margin-bottom:6px}
+.tl p{color:#33525c}
+
+/* 公益足跡 */
+.good{background:var(--sea);color:#fff}
+.good h2{color:#fff}
+.good .lead{color:#c9e6e0}
+.good-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;align-items:start}
+.good-grid>*{min-width:0}
+.gcard{background:#fff;color:var(--ink);border-radius:18px;padding:28px;transition:transform .3s ease}
+.gcard:hover{transform:translateY(-6px)}
+.gcard .ic{font-size:34px;line-height:1;margin-bottom:14px}
+.gcard h3{font-size:25px;color:var(--sea);margin-bottom:10px}
+.gcard p{color:#33525c}
+
+/* 媒體牆 */
+.media-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;align-items:start}
+.media-grid>*{min-width:0}
+.mcard{display:block;background:var(--foam);border:1px solid var(--line);border-radius:18px;padding:26px 28px;color:var(--ink);transition:transform .3s ease,box-shadow .3s ease}
+.mcard:hover{transform:translateY(-6px);box-shadow:0 16px 34px rgba(6,56,74,.14);text-decoration:none}
+.mcard .src{font-size:20px;font-weight:800;letter-spacing:.18em;color:var(--coral);margin-bottom:10px}
+.mcard h3{font-size:24px;line-height:1.55;color:var(--sea);margin-bottom:10px}
+.mcard p{color:var(--muted);font-size:20px}
+
+/* 照片牆 */
+.wall-sec{background:var(--sand)}
+.wall{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.wall>*{min-width:0}
+.wall figure{border-radius:18px;overflow:hidden;background:#fff;box-shadow:0 10px 26px rgba(6,56,74,.10)}
+.wall .ph{overflow:hidden}
+.wall img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .5s ease}
+.wall figure:hover img{transform:scale(1.06)}
+.wall figcaption{color:var(--ink);font-size:20px;padding:13px 18px}
+
+/* 聯絡 */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:start}
+.contact-grid>*{min-width:0}
+.ccard{background:#fff;border:1px solid var(--line);border-radius:20px;padding:32px;box-shadow:0 12px 30px rgba(6,56,74,.08)}
+.ccard h3{font-size:27px;color:var(--sea);margin-bottom:16px}
+.ccard p{margin-bottom:10px;color:#33525c}
+.ccard .big{font-size:30px;font-weight:800;color:var(--sea)}
+.btn{display:inline-block;background:var(--coral);color:#fff;font-weight:800;border-radius:999px;padding:13px 34px;margin-top:14px;transition:transform .25s ease}
+.btn:hover{transform:translateY(-3px);text-decoration:none;color:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+.chips span{background:var(--foam);border:1px solid var(--line);border-radius:999px;padding:6px 18px;font-size:20px;color:var(--sea);font-weight:700}
+
+/* 頁尾 */
+footer{background:var(--sea);color:#dcefeB;text-align:center;padding:52px 20px 60px}
+footer p{margin:8px 0;font-size:21px}
+footer a{color:#ffd9a8}
+#topBtn{position:fixed;right:22px;bottom:26px;z-index:60;width:56px;height:56px;border-radius:50%;border:none;background:var(--coral);color:#fff;font-size:26px;cursor:pointer;box-shadow:0 10px 24px rgba(0,0,0,.28);opacity:0;pointer-events:none;transition:opacity .3s ease}
+#topBtn.show{opacity:1;pointer-events:auto}
+
+@media(max-width:900px){
+  body{word-break:normal}
+  .hero .wrap,.split,.contact-grid{grid-template-columns:1fr}
+  .cards,.good-grid,.media-grid,.wall{grid-template-columns:1fr}
+  .num-grid{grid-template-columns:1fr}
+  .hero h1{font-size:54px}
+  h2{font-size:36px}
+  .timeline::before{left:14px}
+  .tl{grid-template-columns:30px 1fr}
+  .tl .yr{grid-column:2;text-align:left;padding:0 0 4px 6px}
+  .tl .dot{grid-column:1;grid-row:1/3;margin-top:8px}
+  .tl .box{grid-column:2}
+  .dots{display:none}
+}
+</style>
+</head>
+<body>
+
+<nav class="dots" aria-label="段落導覽">
+  <a href="#top" aria-label="開場"></a>
+  <a href="#numbers" aria-label="重點數字"></a>
+  <a href="#resume" aria-label="學經歷"></a>
+  <a href="#expert" aria-label="專長"></a>
+  <a href="#story" aria-label="生活事蹟"></a>
+  <a href="#good" aria-label="公益足跡"></a>
+  <a href="#media" aria-label="媒體牆"></a>
+  <a href="#wall" aria-label="照片牆"></a>
+  <a href="#contact" aria-label="聯絡與連結"></a>
+</nav>
+
+<header class="hero" id="top">
+  <canvas id="bubbles"></canvas>
+  <div class="wrap">
+    <div>
+      <p class="kicker">高雄永安・<span class="nw">石斑魚的故鄉</span></p>
+      <h1>陳坤成</h1>
+      <p class="en">CHEN KUN-CHENG</p>
+      <p class="tag">辭去<span class="nw">台積電工程師</span>，<br>回家把石斑魚 <span class="nw">賣進全台餐桌</span></p>
+      <p class="sub"><span class="nw">2016年</span>一場<span class="nw">霸王級寒流</span>，讓<span class="nw">永安漁損</span>高達<span class="nw">數十億元</span>。他與太太<span class="nw">蘇郁暄</span>雙雙辭去工作返鄉重建，把養殖漁戶連結起來，建立<span class="nw">電商平台</span>，讓<span class="nw">石斑魚產業</span>起死回生。</p>
+      <div class="badges">
+        <span class="nw">111年 農村領航獎</span>
+        <span class="nw">新港社合 執行長</span>
+        <span class="nw">蘇班長安心石斑</span>
+      </div>
+    </div>
+    <figure>
+      <img src="images/hero.webp" alt="陳坤成與太太蘇郁暄手持石斑魚產品合影">
+      <figcaption><span class="nw">陳坤成</span>（左）與太太<span class="nw">蘇郁暄</span>，攜手打造<span class="nw">蘇班長安心石斑</span>品牌</figcaption>
+    </figure>
+  </div>
+  <svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M-60,55 C180,15 420,85 720,50 C1020,15 1260,80 1500,45 L1500,90 L-60,90 Z" fill="#faf3e3" opacity="0.95"></path>
+  </svg>
+</header>
+
+<div class="marquee" aria-hidden="true"><span class="track" data-no-nw>鑽石水養殖　・　低密度無用藥　・　蘇班長安心石斑　・　新港鮮物　・　一日漁夫　・　尻海風漁夫生活節　・　永安青創聚落　・　鑽石水養殖　・　低密度無用藥　・　蘇班長安心石斑　・　新港鮮物　・　一日漁夫　・　尻海風漁夫生活節　・　永安青創聚落　・　</span></div>
+
+<section class="numbers" id="numbers">
+  <div class="wrap">
+    <div class="num-grid">
+      <div class="num rise"><div class="v">2016<small>年</small></div><div class="l"><span class="nw">霸王寒流</span>後 辭職返鄉重建</div></div>
+      <div class="num rise"><div class="v">20<small>人</small></div><div class="l">團隊從 <span class="nw">2人</span> 長到 <span class="nw">20人</span></div></div>
+      <div class="num rise"><div class="v">25<small>%</small></div><div class="l">合作社盈餘 回饋社區</div></div>
+      <div class="num rise"><div class="v">30<small>位</small></div><div class="l">青年陸續 <span class="nw">返鄉投入</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="resume">
+  <div class="wrap">
+    <p class="kicker">學經歷</p>
+    <h2>工程師的腦，<span class="nw">漁村的心</span></h2>
+    <p class="lead">他把<span class="nw">資訊專業</span>與<span class="nw">電商經驗</span>帶回漁村，讓產地被更多人看見。</p>
+    <div class="split">
+      <ul class="resume">
+        <li class="rise"><div class="r"><span class="nw">台積電工程師</span></div><p class="d">資訊背景、熟悉<span class="nw">電子商務</span>，原在<span class="nw">竹科</span>工作；太太<span class="nw">蘇郁暄</span>原在<span class="nw">澳門</span>工作。</p></li>
+        <li class="rise"><div class="r"><span class="nw">2016年</span> 夫妻雙雙辭職返鄉</div><p class="d"><span class="nw">霸王級寒流</span>重創永安，兩人回鄉協助岳父<span class="nw">蘇國禎</span>（<span class="nw">蘇班長</span>）重振魚塭，是當年留下重建的<span class="nw">漁二代</span>。</p></li>
+        <li class="rise"><div class="r"><span class="nw">新港社區發展協會</span> 總幹事</div><p class="d">從<span class="nw">副總幹事</span>做起，連結所有<span class="nw">養殖漁戶</span>團結合作，被稱為社區的<span class="nw">幕後靈魂推手</span>。</p></li>
+        <li class="rise"><div class="r"><span class="nw">新港社區合作社</span> 執行長</div><p class="d"><span class="nw">2020年初</span>創辦<span class="nw">新港社合</span>，生產、<span class="nw">活締處理</span>、加工包裝、行銷、<span class="nw">展售出貨</span>、客服一條龍。</p></li>
+        <li class="rise"><div class="r"><span class="nw">永安青創聚落</span> 推手</div><p class="d">與<span class="nw">農村水保署台南分署</span>合作成立<span class="nw">海邊新手村</span>，前輩當<span class="nw">安青班</span>老師，陪青年返鄉創業。</p></li>
+      </ul>
+      <figure class="rise">
+        <img src="images/team.webp" alt="新港社合青年團隊在魚塭邊合影">
+        <figcaption><span class="nw">新港社合</span>青年團隊，來自<span class="nw">永安、彌陀、茄萣、梓官</span>，被稱為「<span class="nw">石斑魚復仇者聯盟</span>」</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="expert" id="expert">
+  <div class="wrap">
+    <p class="kicker">專長</p>
+    <h2>養好魚，<span class="nw">更要賣好魚</span></h2>
+    <p class="lead">從<span class="nw">鑽石水</span>養殖、品牌電商，到<span class="nw">食魚教育</span>遊程，他把整條產業鏈串起來。</p>
+    <div class="cards">
+      <article class="card rise">
+        <img src="images/farm.webp" alt="蘇班長父子抱著龍膽石斑">
+        <div class="body">
+          <h3><span class="nw">鑽石水</span>・<span class="nw">友善養殖</span></h3>
+          <p><span class="nw">中油天然氣接收站</span>的冷排水經濾菌，水溫<span class="nw">18–22度</span>，讓永安成為<span class="nw">全台唯一</span><span class="nw">純海水飼養區</span>，完全不用地下水。他推廣<span class="nw">低密度、無用藥</span>養殖，自製<span class="nw">蔬果酵素</span>免費教學，配方不藏私全公開。</p>
+        </div>
+      </article>
+      <article class="card rise">
+        <img src="images/brand.webp" alt="蘇班長安心石斑與新港鮮物產品">
+        <div class="body">
+          <h3><span class="nw">品牌電商</span>・<span class="nw">多元通路</span></h3>
+          <p>打造「<span class="nw">蘇班長安心石斑</span>」「<span class="nw">新港鮮物</span>」「<span class="nw">一把青</span>」品牌，產品上架 <span class="nw">MOMO</span>、<span class="nw">博客來</span>、<span class="nw">UDN</span>、<span class="nw">統一生機</span>，實體進駐<span class="nw">新光三越</span>、<span class="nw">遠百夢時代</span>、<span class="nw">漢神百貨</span>，疫情期間銷售逆勢成長。</p>
+        </div>
+      </article>
+      <article class="card rise">
+        <img src="images/tour.webp" alt="蘇班長帶小朋友體驗抱石斑魚">
+        <div class="body">
+          <h3><span class="nw">食魚教育</span>・<span class="nw">產地遊程</span></h3>
+          <p>「<span class="nw">一日漁夫</span>」體驗餵魚、抱魚，<span class="nw">產地餐桌</span>吃石斑料理；<span class="nw">2021年</span>開辦「<span class="nw">尻海風漁夫生活節</span>」，兩天吸引<span class="nw">3,000人次</span>走進漁村。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="story">
+  <div class="wrap">
+    <p class="kicker">生活事蹟</p>
+    <h2>危機，<span class="nw">就是轉機</span></h2>
+    <p class="lead">從<span class="nw">數十億元</span>災損，到<span class="nw">金牌農村</span>與<span class="nw">農村領航獎</span>，這是<span class="nw">新港社區</span>的重生之路。</p>
+    <div class="timeline">
+      <div class="tl rise"><div class="yr nw">2016年</div><div class="dot"></div><div class="box"><h3><span class="nw">霸王寒流</span>，夫妻辭職返鄉</h3><p>永安<span class="nw">石斑魚養殖場</span>受害面積達<span class="nw">8成</span>，<span class="nw">3年</span>養殖成果歸零。他與<span class="nw">蘇郁暄</span>雙雙辭去工作，回家協助重建。</p></div></div>
+      <div class="tl rise"><div class="yr nw">2018年</div><div class="dot"></div><div class="box"><h3><span class="nw">高雄地區金牌農村獎</span></h3><p><span class="nw">蘇班長安心石斑</span>品牌打開知名度，社區凝聚力被看見，<span class="nw">新港社區</span>拿下<span class="nw">高雄地區金牌農村獎</span>。</p></div></div>
+      <div class="tl rise"><div class="yr nw">2020年</div><div class="dot"></div><div class="box"><h3>創辦<span class="nw">新港社合</span>，<span class="nw">全國金牌農村</span>金牌</h3><p>成立<span class="nw">新港社區合作社</span>、自任執行長，產銷分工一條龍；同年<span class="nw">新港社區</span>榮獲「<span class="nw">全國金牌農村</span>」金牌獎。</p></div></div>
+      <div class="tl rise"><div class="yr nw">2021年</div><div class="dot"></div><div class="box"><h3>首屆「<span class="nw">尻海風漁夫生活節</span>」</h3><p>免費讓<span class="nw">54家攤商</span>進駐，兩天吸引<span class="nw">3,000人次</span>；社區再獲<span class="nw">第二屆金牌農村競賽</span>金牌，漁產品連續<span class="nw">4年</span>入選「<span class="nw">全國農村好物</span>」。</p></div></div>
+      <div class="tl rise"><div class="yr nw">2022年</div><div class="dot"></div><div class="box"><h3><span class="nw">111年</span> <span class="nw">第三屆農村領航獎</span></h3><p><span class="nw">行政院農委會水土保持局</span>主辦，全國數百人參賽、決選<span class="nw">30名</span>；他讓<span class="nw">石斑魚產業</span>起死回生、建立<span class="nw">電商平台</span>多元行銷，榮獲<span class="nw">農村領航獎</span>。</p></div></div>
+      <div class="tl rise"><div class="yr nw">2023年</div><div class="dot"></div><div class="box"><h3>「<span class="nw">魚餅酥酥</span>」<span class="nw">ITQI二星</span>肯定</h3><p>與<span class="nw">高雄科技大學</span>團隊合作，用<span class="nw">龍虎石斑魚骨</span>萃取開發「<span class="nw">魚餅酥酥</span>」，拿下比利時<span class="nw">ITQI國際評鑑</span>風味絕佳獎<span class="nw">2星</span>。</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="good" id="good">
+  <div class="wrap">
+    <p class="kicker">公益足跡</p>
+    <h2>要大家一起好，<span class="nw">產業才能長久</span></h2>
+    <p class="lead">「要大家一起好，凝聚力量，這個地方、這個產業才能被外界所看見。」</p>
+    <div class="good-grid">
+      <div class="gcard rise"><div class="ic">🐟</div><h3>盈餘<span class="nw">25%</span> 回饋社區</h3><p><span class="nw">新港社合</span>盈餘<span class="nw">25%</span>回饋社區，投入<span class="nw">銀髮照護</span>與<span class="nw">生態保育</span>，讓產業與社區共好。</p></div>
+      <div class="gcard rise"><div class="ic">🌱</div><h3><span class="nw">酵素配方</span> 免費公開</h3><p>自製<span class="nw">蔬果酵素</span>淨化水質，免費教學、配方不藏私，鼓勵周邊<span class="nw">養殖戶</span>一起投入<span class="nw">友善養殖</span>。</p></div>
+      <div class="gcard rise"><div class="ic">🏠</div><h3><span class="nw">海邊新手村</span> 陪青年返鄉</h3><p><span class="nw">永安青創聚落</span>讓想返鄉、創業的青年先試試看，前輩當<span class="nw">安青班</span>老師，不必擔心跌倒。</p></div>
+      <div class="gcard rise"><div class="ic">🎣</div><h3><span class="nw">食魚教育</span> 走進校園百貨</h3><p>從<span class="nw">一日漁夫</span>到<span class="nw">新光三越</span><span class="nw">食魚教育</span>快閃，教孩子認識魚種、愛魚吃魚。</p></div>
+      <div class="gcard rise"><div class="ic">💍</div><h3>為長輩辦<span class="nw">金婚婚禮</span></h3><p>在地有<span class="nw">三十幾對</span>長輩攜手超過<span class="nw">五十年</span>，團隊在<span class="nw">青創聚落</span>古厝為他們拍婚紗、辦婚禮。</p></div>
+      <div class="gcard rise"><div class="ic">🤝</div><h3>現金支付，漁民收入<span class="nw">增20%</span></h3><p>大盤商開<span class="nw">3個月票期</span>，<span class="nw">新港社合</span>支付漁民現金；合作漁民收入增加<span class="nw">20%以上</span>。</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="media">
+  <div class="wrap">
+    <p class="kicker">媒體牆</p>
+    <h2>產地，<span class="nw">被更多人看見</span></h2>
+    <p class="lead">從<span class="nw">微笑台灣</span>到<span class="nw">自由時報</span>，媒體記錄下這支<span class="nw">石斑魚復仇者聯盟</span>。</p>
+    <div class="media-grid">
+      <a class="mcard rise" href="https://smiletaiwan.cw.com.tw/article/6663" target="_blank" rel="noopener"><div class="src">微笑台灣</div><h3><span class="nw">石斑魚復仇者聯盟</span>！開箱<span class="nw">高雄永安新港社區</span>漁村</h3><p><span class="nw">2023年</span>專訪，記錄<span class="nw">鑽石水</span>、<span class="nw">友善養殖</span>與<span class="nw">海邊新手村</span>。</p></a>
+      <a class="mcard rise" href="https://news.ltn.com.tw/news/life/breakingnews/4044124" target="_blank" rel="noopener"><div class="src">自由時報</div><h3><span class="nw">工程師返漁鄉</span>發揮專長，獲選「<span class="nw">農村領航獎</span>」</h3><p><span class="nw">2022年</span>報導<span class="nw">第三屆農村領航獎</span>得主<span class="nw">陳坤成</span>。</p></a>
+      <a class="mcard rise" href="https://takao.kcg.gov.tw/article/860" target="_blank" rel="noopener"><div class="src">高雄畫刊</div><h3><span class="nw">新港漁青</span>「<span class="nw">尻海風</span>」的潮生活</h3><p><span class="nw">高雄市政府新聞局</span>專題，記錄<span class="nw">金牌農村</span>與<span class="nw">漁夫生活節</span>。</p></a>
+      <a class="mcard rise" href="https://se.wda.gov.tw/Keyword/Article/Details/362" target="_blank" rel="noopener"><div class="src">社會經濟入口網</div><h3><span class="nw">漁二代</span>齊力復興「<span class="nw">石斑魚的故鄉</span>」</h3><p><span class="nw">勞動部</span>多元培力案例，詳述<span class="nw">電商通路</span>與社區共好模式。</p></a>
+      <a class="mcard rise" href="https://www.nownews.com/news/4049083" target="_blank" rel="noopener"><div class="src">NOWnews</div><h3>翻轉在地產業，<span class="nw">新港社區</span>發展電商創<span class="nw">石斑魚新榮景</span></h3><p>記錄<span class="nw">新港鮮物</span>上架<span class="nw">MOMO</span>、<span class="nw">博客來</span>、<span class="nw">UDN</span>的歷程。</p></a>
+      <a class="mcard rise" href="https://www.ftvnews.com.tw/news/detail/2023A14W0008" target="_blank" rel="noopener"><div class="src">民視新聞網</div><h3><span class="nw">龍虎石斑魚</span>做成餅乾，「<span class="nw">魚餅酥酥</span>」落實循環永續</h3><p><span class="nw">2023年</span>報導<span class="nw">ITQI二星</span>肯定的<span class="nw">石斑魚加工品</span>。</p></a>
+    </div>
+  </div>
+</section>
+
+<section class="wall-sec" id="wall">
+  <div class="wrap">
+    <p class="kicker">照片牆</p>
+    <h2>漁村日常，<span class="nw">認真又有餘裕</span></h2>
+    <p class="lead">走進產地，才會發現有一群人，在漁村過得很認真又有餘裕。</p>
+    <div class="wall">
+      <figure class="rise"><div class="ph"><img src="images/wall-table.webp" alt="鑽石沙灣卡夫卡海岸餐桌"></div><figcaption><span class="nw">鑽石沙灣</span>「<span class="nw">卡夫卡海岸餐桌</span>」，在地食材配上唯美佈置</figcaption></figure>
+      <figure class="rise"><div class="ph"><img src="images/wall-banzhang.webp" alt="蘇班長抱著石斑魚"></div><figcaption><span class="nw">蘇班長</span>抱石斑，<span class="nw">一日漁夫</span>的招牌畫面</figcaption></figure>
+      <figure class="rise"><div class="ph"><img src="images/wall-visit.webp" alt="社區交流參訪活動合影"></div><figcaption><span class="nw">社區交流參訪</span>，把<span class="nw">金牌農村</span>經驗分享出去</figcaption></figure>
+      <figure class="rise"><div class="ph"><img src="images/wall-mayor.webp" alt="苗栗市長參訪永安漁場"></div><figcaption><span class="nw">苗栗市長</span>參訪<span class="nw">永安漁場</span>，體驗抱魚與<span class="nw">石斑魚料理</span></figcaption></figure>
+      <figure class="rise"><div class="ph"><img src="images/wall-education.webp" alt="新光三越食魚教育活動"></div><figcaption><span class="nw">新光三越</span><span class="nw">食魚教育</span>，孩子拿著石斑魚圖卡</figcaption></figure>
+      <figure class="rise"><div class="ph"><img src="images/wall-biscuit.webp" alt="魚餅酥酥與ITQI二星獎牌"></div><figcaption>「<span class="nw">魚餅酥酥</span>」與<span class="nw">2023年</span><span class="nw">ITQI二星</span>獎牌</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <p class="kicker">聯絡與連結</p>
+    <h2>來永安，<span class="nw">吃一尾安心石斑</span></h2>
+    <p class="lead"><span class="nw">真空石斑魚片</span>、魚塊、<span class="nw">料理湯包</span>，讓料理小白也能輕鬆下廚。</p>
+    <div class="contact-grid">
+      <div class="ccard rise">
+        <h3><span class="nw">蘇班長安心漁場</span></h3>
+        <p>地址：<span class="nw">高雄市永安區永達路72-2號</span></p>
+        <p>電話：<a class="big nw" href="tel:+886901319085">0901-319-085</a></p>
+        <p>營業時間：<span class="nw">10:00–18:00</span></p>
+        <a class="btn" href="https://www.trustfish.com.tw" target="_blank" rel="noopener">蘇班長安心石斑 官網</a>
+      </div>
+      <div class="ccard rise">
+        <h3><span class="nw">新港社區合作社</span></h3>
+        <p>地址：<span class="nw">高雄市永安區永達路72-2號</span></p>
+        <p>電話：<a class="big nw" href="tel:+88676911913">07-6911913</a></p>
+        <p>營業時間：<span class="nw">10:00–18:00</span></p>
+        <div class="chips"><span class="nw">FB 蘇班長-安心石斑故事館</span><span class="nw">FB 新港社合</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>本網頁由 Muse AI 製作</p>
+  <p>出品人 <a href="https://www.bymyway.com/" target="_blank" rel="noopener">大樹教練</a></p>
+  <p>友善連結 <a href="https://event.bymyway.com/curated/rongtree/" target="_blank" rel="noopener">榮樹下</a></p>
+  <p><a href="https://event.bymyway.com/curated/skyteam/" target="_blank" rel="noopener">顧問師天團・人才軍火庫</a></p>
+</footer>
+
+<button id="topBtn" aria-label="回到頂部">↑</button>
+
+<script>
+// 氣泡 Canvas
+(function(){
+  var c=document.getElementById('bubbles'),x=c.getContext('2d'),W,H,bs=[];
+  function rs(){W=c.width=c.offsetWidth;H=c.height=c.offsetHeight;}
+  rs();addEventListener('resize',rs);
+  for(var i=0;i<46;i++)bs.push({x:Math.random(),y:Math.random(),r:2+Math.random()*9,s:.0006+Math.random()*.0016,o:.12+Math.random()*.35});
+  (function loop(){
+    x.clearRect(0,0,W,H);
+    bs.forEach(function(b){
+      b.y-=b.s;if(b.y<-.03){b.y=1.03;b.x=Math.random();}
+      x.beginPath();x.arc(b.x*W+Math.sin(b.y*22)*9,b.y*H,b.r,0,7);
+      x.strokeStyle='rgba(255,255,255,'+b.o+')';x.lineWidth=1.6;x.stroke();
+      x.beginPath();x.arc(b.x*W-b.r*.3,b.y*H-b.r*.3,b.r*.28,0,7);
+      x.fillStyle='rgba(255,255,255,'+(b.o*.8)+')';x.fill();
+    });
+    requestAnimationFrame(loop);
+  })();
+})();
+// 捲動淡入＋錨點直達修正
+var io=new IntersectionObserver(function(es){
+  es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});
+},{threshold:.12});
+document.querySelectorAll('.rise').forEach(function(el){io.observe(el);});
+function revealInView(){
+  document.querySelectorAll('.rise:not(.in)').forEach(function(el){
+    var r=el.getBoundingClientRect();
+    if(r.top<innerHeight&&r.bottom>0)el.classList.add('in');
+  });
+}
+revealInView();
+addEventListener('load',function(){setTimeout(revealInView,400);});
+addEventListener('hashchange',function(){setTimeout(revealInView,650);setTimeout(revealInView,1300);});
+// 導覽圓點＋回頂按鈕
+var dots=document.querySelectorAll('.dots a'),secs=[...dots].map(function(a){return document.querySelector(a.getAttribute('href'));});
+var topBtn=document.getElementById('topBtn');
+addEventListener('scroll',function(){
+  var y=scrollY+innerHeight*.4,cur=0;
+  secs.forEach(function(s,i){if(s&&s.offsetTop<=y)cur=i;});
+  dots.forEach(function(a,i){a.classList.toggle('on',i===cur);});
+  topBtn.classList.toggle('show',scrollY>700);
+},{passive:true});
+topBtn.onclick=function(){scrollTo({top:0,behavior:'smooth'});};
+</script>
+</body>
+</html>
